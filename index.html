@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv | Frontend Web Developer</title>
+    <meta name="description" content="Portfolio of Dhruv, a passionate Frontend Web Developer specializing in HTML, CSS, and JavaScript.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <a href="#hero" class="logo">DHRUV<span>.</span></a>
+        <div class="menu-btn" id="menu-btn">
+            <i class='bx bx-menu'></i>
+        </div>
+        <nav class="nav-links" id="nav-links">
+            <a href="#hero" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h2 class="greeting">Hello, I'm</h2>
+            <h1 class="name">Dhruv</h1>
+            <h3 class="title">Frontend Web Developer</h3>
+            <p class="intro">I craft premium, beautifully designed, and highly interactive web experiences. Bringing elegant solutions to life through code and creativity.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#" class="btn btn-outline" id="download-btn">Download Resume</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <!-- Placeholder for profile image -->
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dhruv - Web Developer">
+            </div>
+            <div class="floating-badge badge-1">UI/UX</div>
+            <div class="floating-badge badge-2">Frontend</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header dark-text">
+            <h2>About Me</h2>
+            <p>Passionate about pixel-perfect design and clean code</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>Transforming ideas into digital reality</h3>
+                <p>As a frontend developer, I bridge the gap between design and engineering. My focus is on creating web applications that not only look luxurious and modern but also provide intuitive and flawless user experiences.</p>
+                <p>With a strong foundation in HTML, CSS, and modern JavaScript, I build responsive, accessible, and performant interfaces that leave a lasting impression.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <h4>2+</h4>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h4>20+</h4>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <h4>100%</h4>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="section-header text-light">
+            <h2>My Skills</h2>
+            <p>Technologies I master to build premium digital experiences</p>
+        </div>
+        
+        <div class="skills-container">
+            <div class="skill-circle">
+                <div class="skill-inner">
+                    <i class='bx bxl-html5'></i>
+                    <span>HTML</span>
+                </div>
+            </div>
+            <div class="skill-circle">
+                <div class="skill-inner">
+                    <i class='bx bxl-css3'></i>
+                    <span>CSS</span>
+                </div>
+            </div>
+            <div class="skill-circle">
+                <div class="skill-inner">
+                    <i class='bx bxl-javascript'></i>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+            <div class="skill-circle">
+                <div class="skill-inner">
+                    <i class='bx bxl-react'></i>
+                    <span>React</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-header dark-text">
+            <h2>Featured Projects</h2>
+            <p>A selection of my best work</p>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Food Delivery App">
+                </div>
+                <div class="project-info">
+                    <h3>Food Delivery App</h3>
+                    <p class="short-desc">A modern and seamless food delivery platform tailored for quick and responsive user interactions.</p>
+                    <button class="btn btn-small btn-project" data-project="1">View Details</button>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gym Application">
+                </div>
+                <div class="project-info">
+                    <h3>Gym Application</h3>
+                    <p class="short-desc">A luxury fitness tracker UI focused on elegant layouts and performance tracking aesthetics.</p>
+                    <button class="btn btn-small btn-project" data-project="2">View Details</button>
+                </div>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pet Health Care">
+                </div>
+                <div class="project-info">
+                    <h3>Pet Health Care</h3>
+                    <p class="short-desc">A comprehensive dashboard for managing pet health records in a clean and accessible format.</p>
+                    <button class="btn btn-small btn-project" data-project="3">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal (Hidden by default) -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h2 id="modal-title">Project Title</h2>
+                
+                <div class="modal-tech">
+                    <strong>Technologies used:</strong> <span id="modal-tech">HTML, CSS, JavaScript (Vanilla)</span>
+                </div>
+                
+                <div class="modal-details">
+                    <div class="detail-block">
+                        <h4>Purpose of the project</h4>
+                        <p id="modal-purpose">To provide an elegant solution...</p>
+                    </div>
+                    <div class="detail-block">
+                        <h4>How it helps users</h4>
+                        <p id="modal-how">By offering a robust and intuitive UI...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-header text-light">
+                <h2>Let's Collaborate</h2>
+                <p>Interested in working together? Get in touch via the channels below.</p>
+            </div>
+            
+            <div class="contact-cards">
+                <a href="tel:8320550463" class="contact-card">
+                    <i class='bx bx-phone-call'></i>
+                    <h4>Phone</h4>
+                    <p>8320550463</p>
+                </a>
+                
+                <a href="mailto:dcp2801006@gmail.com" class="contact-card">
+                    <i class='bx bx-envelope'></i>
+                    <h4>Email</h4>
+                    <p>dcp2801006@gmail.com</p>
+                </a>
+                
+                <a href="https://instagram.com/dhruvpatel_0711" target="_blank" class="contact-card">
+                    <i class='bx bxl-instagram'></i>
+                    <h4>Instagram</h4>
+                    <p>@dhruvpatel_0711</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">DHRUV<span>.</span></div>
+            <div class="social-icons">
+                <a href="https://instagram.com/dhruvpatel_0711" target="_blank"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+                <a href="#"><i class='bx bxl-github'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; <span id="year"></span> Dhruv. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
